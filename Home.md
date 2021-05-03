@@ -6,12 +6,48 @@ J'aimerais attraper les prises
 
 Afin de monter le mur
 
+
 ***
 
+En tant que joueur 
 
-* Le joueur doit pouvoir attraper une prise
-* Les boutons doivent avoir des couleurs aléatoires
-* Le joueur gagne plus de points en fonction de ses prises
-* Le joueur peut avancer plus rapidement en fonction de ses prises
-* Le joueur a un temps limite pour jouer
-* Le joueur obtient des combos (permet d'avancer plus vite et obtenir plus de points) lorsqu'il récupère plusieurs prises parfaitement à la suite
+J'aimerais que les boutons changent de couleurs
+
+Afin d'avoir plus de challenge dans le jeu
+
+
+***
+
+En tant que joueur
+
+J'aimerais gagner des points
+
+Afin de me comparer à mon adversaire
+
+
+***
+
+En tant que joueur
+
+J'aimerais pouvoir avancer plus rapidement
+
+Afin de récupérer plus de points et ainsi pouvoir atteindre le sommet avant mon adversaire
+
+
+***
+
+En tant que joueur
+
+J'aimerais avoir un temps limité
+
+Afin d'avoir un défi à réaliser en un temps imparti
+
+
+
+***
+
+En tant que joueur
+
+J'aimerais avoir la possibilité de réaliser des combos
+
+Afin de gagner plus de points ainsi qu'augmenter ma vitesse
