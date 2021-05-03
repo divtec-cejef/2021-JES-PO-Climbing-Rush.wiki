@@ -1,5 +1,11 @@
 # User's story's
 
+En tant que joueur
+J'aimerais attraper les prises
+Afin de monter le mur
+
+***
+
 * Le joueur doit pouvoir attraper une prise
 * Les boutons doivent avoir des couleurs aléatoires
 * Le joueur gagne plus de points en fonction de ses prises
