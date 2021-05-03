@@ -5,4 +5,4 @@
 * Le joueur gagne plus de points en fonction de ses prises
 * Le joueur peut avancer plus rapidement en fonction de ses prises
 * Le joueur a un temps limite pour jouer
-* Le joueur obtient des combos (permet d'avancer plus vite et obtenir plus de points) lorsqu'il récupère plusieurs prises parfaitement à la suite)
+* Le joueur obtient des combos (permet d'avancer plus vite et obtenir plus de points) lorsqu'il récupère plusieurs prises parfaitement à la suite
