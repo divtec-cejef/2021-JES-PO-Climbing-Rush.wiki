@@ -61,3 +61,16 @@ En tant que joueur
 J'aimerais avoir un indicateur sur la prise courante (rond coloré rétrécissant)
 
 Afin de savoir a quel moment je dois appuyer sur le bouton correspondant 
+
+
+
+***
+
+En tant que joueur
+
+J'aimerais avoir un personnage articulé
+
+Afin que le jeu soit plus réaliste
+
+
+
