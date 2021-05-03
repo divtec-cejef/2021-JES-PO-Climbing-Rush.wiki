@@ -48,6 +48,17 @@ Afin d'avoir un défi à réaliser en un temps imparti
 
 En tant que joueur
 
+J'aimerais avoir un décompte au début de la partie avant que celle-ci débute
+
+Afin de me préparer avant de jouer
+
+
+
+
+***
+
+En tant que joueur
+
 J'aimerais avoir la possibilité de réaliser des combos
 
 Afin de gagner plus de points ainsi qu'augmenter ma vitesse
