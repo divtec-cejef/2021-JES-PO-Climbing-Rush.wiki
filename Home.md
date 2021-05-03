@@ -83,3 +83,11 @@ J'aimerais qu'il y un décors
 Afin d'améliorer la qualité de jeu
 
 
+
+***
+
+En tant que joueur
+
+J'aimerais les objets 3D aient des textures
+
+Afin d'avoir un confort visuel
