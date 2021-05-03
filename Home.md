@@ -74,3 +74,12 @@ Afin que le jeu soit plus réaliste
 
 
 
+***
+
+En tant que joueur
+
+J'aimerais qu'il y un décors
+
+Afin d'améliorer la qualité de jeu
+
+
