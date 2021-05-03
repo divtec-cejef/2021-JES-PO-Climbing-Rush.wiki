@@ -4,7 +4,7 @@
 * J'aimerais attraper les prises
 * Afin de monter le mur
 
---
+**
 
 * Le joueur doit pouvoir attraper une prise
 * Les boutons doivent avoir des couleurs aléatoires
