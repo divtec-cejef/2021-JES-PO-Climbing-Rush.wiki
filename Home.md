@@ -51,3 +51,13 @@ En tant que joueur
 J'aimerais avoir la possibilité de réaliser des combos
 
 Afin de gagner plus de points ainsi qu'augmenter ma vitesse
+
+
+
+***
+
+En tant que joueur
+
+J'aimerais avoir un indicateur sur la prise courante (rond coloré rétrécissant)
+
+Afin de savoir a quel moment je dois appuyer sur le bouton correspondant 
