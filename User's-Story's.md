@@ -1,5 +1,3 @@
-# User's story's
-
 En tant que joueur
 
 J'aimerais attraper les prises
