@@ -2,8 +2,8 @@
 
 Environnement utilisés :
 
-* Unity 2020.03
-* Rider (JetBrains)
+* Unity 2020.03 : Moteur de jeu, permettant la création et de gestion de contenu 3D
+* Rider (JetBrains) : IDE multiplateforme
 
 
 ## Logiciel
@@ -24,7 +24,8 @@ Environnement utilisés :
 * Se connecter avec son compte JetBrains lors du premier démarrage
 
 
-### Linker Rider sur Unity
+### Ouvrir les scripts C# sur Unity depuis Rider 
+
 * Dans un projet Unity
 * Edit > Prefrences > Exertnal Tools
 * Sous la liste déroulante _External Script Editor_ choisir Rider xxxx.x.x (JetBrains ToolBox) 
