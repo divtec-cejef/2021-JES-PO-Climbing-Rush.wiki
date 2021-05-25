@@ -1,9 +1,25 @@
 ## Environnement de développement
 
-Environnement: utilisés :
+Environnement utilisés :
 
 * Unity 2020.03
 * Rider (JetBrains)
 
+
+## Logiciel
+
+### Unity Hub
+
+* Créer un compte étudiant ou personnel sur le site d'Unity : [https://unity.com/](https://unity.com/)
+* Télécharger Unity Hub
+* Se connecter avec notre compte précédement créer sur Unity Hub. Attention il ne faut pas être connecté au réseau DIVTEC lors de la connexion du compte sur Unity Hub 
+* Ajouter la version recommandé d'Unity (pour notre part : Unity 2021.3....) Attention il ne faut pas être connecté au réseau DIVTEC lors de l'installation de la version sur Unity Hub.
+
+### Rider (JetBrains)
+
+* Télécharger Rider depuis ce lien : [https://www.jetbrains.com/rider/](https://www.jetbrains.com/rider/)
+* Installer Rider avec les paramètres par défaut
+* Ne pas ajouter d'option lors de premier démarrage de Rider
+* Se connecter avec son compte JetBrains lors du premier démarrage
 
 
