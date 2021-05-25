@@ -24,3 +24,8 @@ Environnement utilisés :
 * Se connecter avec son compte JetBrains lors du premier démarrage
 
 
+### Linker Rider sur Unity
+* Dans un projet Unity
+* Edit > Prefrences > Exertnal Tools
+* Sous la liste déroulante _External Script Editor_ choisir Rider xxxx.x.x (JetBrains ToolBox) 
+* (Mettre une image)
