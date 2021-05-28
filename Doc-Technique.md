@@ -29,4 +29,4 @@ Environnement utilisés :
 * Dans un projet Unity
 * Edit > Prefrences > Exertnal Tools
 * Sous la liste déroulante _External Script Editor_ choisir Rider xxxx.x.x (JetBrains ToolBox) 
-* (Mettre une image)
+* ![https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_external_tools.png](Eddit > Preferences > External Tools > Editor)
