@@ -39,7 +39,7 @@ Nous utilisons la plaque _Zero Delay Arcade_ qui permet de faire l'interface ent
 
 Voici comment connecter les boutons à la plaque : 
 
-* Brancher les fils aux boutons 
+* Brancher les fils aux boutons (répétez 5 fois)
 * ![Brancher les fils aux boutons](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Connection_boutons_fils.jpg)
 * Connecter les boutons à la plaque
 * (image où est connecté les boutons à la plaque)
