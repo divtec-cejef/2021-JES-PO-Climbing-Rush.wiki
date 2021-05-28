@@ -30,3 +30,28 @@
 * Edit > Preferences > Exertnal Tools
 * Sous la liste déroulante _External Script Editor_ choisir Rider xxxx.x.x (numéro de version)
 * ![Fenêtre des preferences Unity](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_external_tools.png)
+
+
+
+## Matériel
+
+Nous utilisons la plaque _Zero Delay Arcade_ qui permet de faire l'interface entre le PC et les boutons. La plaque se connecte en USB au PC. 
+
+Voici comment connecter les boutons à la plaque : 
+
+* Brancher les fils aux boutons 
+* ![Brancher les fils aux boutons](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Connection_boutons_fils.jpg)
+* Connecter les boutons à la plaque
+* (image où est connecté les boutons à la plaque)
+* connecter le câble USB à la plaque 
+* (image où est conneté le câble USB à la plaque)
+* Connecter le port USB de la carte sur un PC
+
+
+La carte se fait reconnecter automatiquement par Windows. Pour vérifier cela il suffit d'aller voir les propriétés de cette dernière :
+* WIN + R 
+* Saisir dans la boîte de dialogue qui a apparut : _joy.cpl_
+* sélectionner *Generic USB Joystick* 
+* Propriétés
+
+En appuyant sur les boutons physiques, les boutons virtuels de 1 - 5 devrait s'allumer en rouge.
