@@ -1,6 +1,6 @@
 ## Environnement de développement
 
-Environnement utilisés :
+### Environnement utilisés 
 
 * Unity 2020.03 : Moteur de jeu, permettant la création et la gestion de contenu 3D
 * Rider (JetBrains) : IDE multiplateforme
