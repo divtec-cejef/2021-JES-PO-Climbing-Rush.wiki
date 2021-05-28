@@ -27,6 +27,6 @@ Environnement utilisés :
 ### Ouvrir les scripts C# sur Unity depuis Rider 
 
 * Dans un projet Unity
-* Edit > Prefrences > Exertnal Tools
-* Sous la liste déroulante _External Script Editor_ choisir Rider xxxx.x.x (JetBrains ToolBox) 
+* Edit > Preferences > Exertnal Tools
+* Sous la liste déroulante _External Script Editor_ choisir Rider xxxx.x.x (numéro de version)
 * ![Fenêtre des preferences Unity](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_external_tools.png)
