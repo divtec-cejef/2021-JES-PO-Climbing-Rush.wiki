@@ -35,6 +35,11 @@
 
 ## Matériel
 
+Liste du matériels : 
+* 10x boutons pressoirs
+* 10x câbles pour connecter les boutons à la plaque _Zero Delay Arcade_
+* 1x câble pour connecter la plaque _Zero Delay Arcade_ à un PC
+
 Nous utilisons la plaque _Zero Delay Arcade_ qui permet de faire l'interface entre le PC et les boutons. La plaque se connecte en USB au PC. 
 
 Voici comment connecter les boutons à la plaque : 
@@ -49,7 +54,7 @@ Voici comment connecter les boutons à la plaque :
 La carte se fait reconnecter automatiquement par Windows. Pour vérifier cela il suffit d'aller voir les propriétés de cette dernière :
 * WIN + R 
 * Saisir dans la boîte de dialogue qui a apparut : _joy.cpl_
-* sélectionner *Generic USB Joystick* 
+* Sélectionner *Generic USB Joystick* 
 * Propriétés
 
 En appuyant sur les boutons physiques, les boutons virtuels de 1 - 5 devrait s'allumer en rouge.
