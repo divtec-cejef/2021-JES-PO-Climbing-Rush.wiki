@@ -54,7 +54,41 @@ Voici comment connecter les boutons à la plaque :
 La carte se fait reconnecter automatiquement par Windows. Pour vérifier cela il suffit d'aller voir les propriétés de cette dernière :
 * WIN + R 
 * Saisir dans la boîte de dialogue qui a apparut : _joy.cpl_
-* Sélectionner *Generic USB Joystick* 
+* Sélectionner **Generic USB Joystick** 
 * Propriétés
 
 En appuyant sur les boutons physiques, les boutons virtuels de 1 - 5 devrait s'allumer en rouge.
+
+
+***
+
+
+## Récupération des inputs des 10 boutons pressoirs
+
+### Installation du paquet **Input System**
+
+Grâce à la plaque **Generic USB Joystick**, les boutons pressoirs fonctionnent comme une manette de jeu. Pour qu'on puisse gérer des actions lorsqu'on appuie sur les boutons on doit installer un package dans Unity.
+
+* Dans le projet Unity : 
+   * Dans le menu en haut **Window** > **Package Manager**
+   * Il faut trier la liste des paquets par **Unity Registry**
+   * Rechercher dans la zone de recherche **Input System**, et installez-le
+   * ![Package Input System](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Window_Package_Manager_InputSystem.png)
+
+
+### Faire un lien entre Unity et les boutons
+
+* Dans le projet > **Assets** > **Create** > **Input Actions**
+   * Nommez-le **PlayerControls**
+* Ouvrez-le, et ajouter **Action Maps** à l'aide du petit bouton **+**
+   * Nommez-le **Gameplay**
+* Dans la deuxième colonne une action s'est créee
+   * Rennomez-la en **Button1**
+   * Faites descendre la petite flèche, un champ **<No Binding>** doit apparaître
+   * Sur ce champ, dans **Properties** (troisième colonne), un champ **Path** avec une liste déroulante doit figurer
+   * Cliquez sur cette dernière, et un bouton **Listen** apparaît
+   * Le bouton **Listen** va écouter les ports où il recevra une entrée, donc appuyer sur le premier bouton de votre plaque
+   * Et nom de votre bouton doit apparaître, sélectionnez-le
+   * Répétez les opérations avec les neufs autres boutons restants
+
+
