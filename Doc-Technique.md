@@ -11,7 +11,7 @@
 ### Unity Hub
 
 * Créer un compte personnel sur le site d'Unity : [https://unity.com/](https://unity.com/)
-* Télécharger Unity Hub
+* Télécharger Unity Hub :
 * Se connecter avec notre compte précédement créer sur Unity Hub. 🔴 Attention il ne faut pas être connecté au réseau DIVTEC lors de la connexion du compte sur Unity Hub 
 * Ajouter la version recommandé d'Unity (pour notre part : Unity 2020.3....). 🔴 Attention il ne faut pas être connecté au réseau DIVTEC lors de l'installation de la version sur Unity Hub.
 
@@ -26,7 +26,7 @@
 
 ### Ouvrir les scripts C# sur Unity depuis Rider 
 
-* Dans un projet Unity
+* Dans un projet Unity suivre les étapes suivamtes :
 * Edit > Preferences > Exertnal Tools
 * Sous la liste déroulante _External Script Editor_ choisir Rider xxxx.x.x (numéro de version)
 * ![Fenêtre des preferences Unity](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_external_tools.png)
