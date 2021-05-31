@@ -1,27 +1,25 @@
 ## Environnement de développement
 
-### Environnement utilisés 
-
-* Unity 2020.03 : Moteur de jeu, permettant la création et la gestion de contenu 3D
-* Rider (JetBrains) : IDE multiplateforme
-
-
-## Logiciel
-
 ### Unity Hub
+
+Moteur de jeu, permettant la création et la gestion de contenu 3D
 
 * Créer un compte personnel sur le site d'Unity : [https://unity.com/](https://unity.com/)
 * Télécharger Unity Hub :
 * Se connecter avec notre compte précédement créer sur Unity Hub. 🔴 Attention il ne faut pas être connecté au réseau DIVTEC lors de la connexion du compte sur Unity Hub 
 * Ajouter la version recommandé d'Unity (pour notre part : Unity 2020.3....). 🔴 Attention il ne faut pas être connecté au réseau DIVTEC lors de l'installation de la version sur Unity Hub.
+   * Lancer **Unity Hub**, dans le menu de gauche **Installs**, bouton **ADD** et installer la version recommandé. 🔴 Lors de l'installation de Unity il ne faut pas installer **Visual Studio**, nous utiliserons un autre IDE (_Rider_).
+   * ![Unity Hub installs](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Hub_Installs.png)
 
 
 ### Rider (JetBrains)
 
+IDE multiplateforme
+
 * Télécharger Rider depuis ce lien : [https://www.jetbrains.com/rider/](https://www.jetbrains.com/rider/)
 * Installer Rider avec les paramètres par défaut
 * Ne pas ajouter d'option lors de premier démarrage de Rider
-* Se connecter avec son compte JetBrains lors du premier démarrage
+* Se connecter avec son compte JetBrains lors du premier démarrage ou activer la licence d'essai de 30 jours
 
 
 ### Ouvrir les scripts C# sur Unity depuis Rider 
@@ -31,6 +29,8 @@
 * Sous la liste déroulante _External Script Editor_ choisir Rider xxxx.x.x (numéro de version)
 * ![Fenêtre des preferences Unity](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_external_tools.png)
 
+
+***
 
 
 ## Matériel
