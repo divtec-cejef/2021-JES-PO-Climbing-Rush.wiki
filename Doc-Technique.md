@@ -1,8 +1,8 @@
 ## Sommmaire
 
 * [Environnement de développement](#Environnement-de-développement)
-   * [Unity Hub](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#Unity Hub)
-   * [Rider (JetBrains)](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique/#Rider (JetBrains))
+   * [Unity Hub](#Unity-Hub)
+   * [Rider (JetBrains)](#Rider-(JetBrains))
 
 
 
