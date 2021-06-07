@@ -90,6 +90,7 @@ Grâce à la plaque **Generic USB Joystick**, les boutons pressoirs fonctionnent
    * Le bouton **Listen** va écouter les ports où il recevra une entrée, donc appuyer sur le premier bouton de votre plaque
    * Et le nom de l'entrée du bouton doit apparaître, sélectionnez-le
    * Répétez les opérations avec les neufs autres boutons restants
+   *
 
 
 
