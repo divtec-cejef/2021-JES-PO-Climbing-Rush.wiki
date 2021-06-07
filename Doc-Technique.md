@@ -1,7 +1,7 @@
 ## Sommmaire
 
-* [Environnement de développement](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique/#https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique/_edit)
-   * [Unity Hub](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique/#Unity Hub)
+* [Environnement de développement](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique/#https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique/#Environnement de développement)
+   * [Unity Hub](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#Unity Hub)
    * [Rider (JetBrains)](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique/#Rider (JetBrains))
 
 
