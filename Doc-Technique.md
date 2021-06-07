@@ -90,7 +90,7 @@ Grâce à la plaque **Generic USB Joystick**, les boutons pressoirs fonctionnent
    * Le bouton **Listen** va écouter les ports où il recevra une entrée, donc appuyer sur le premier bouton de votre plaque
    * Et le nom de l'entrée du bouton doit apparaître, sélectionnez-le
    * Répétez les opérations avec les neufs autres boutons restants
-   *
+   * ![Button listen](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Control_Gameplay_listen_button.png)
 
 
 
