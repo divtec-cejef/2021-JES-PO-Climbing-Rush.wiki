@@ -6,7 +6,7 @@
    * [Ouvrir les scripts C# sur Unity depuis Rider](#Ouvrir-les-scripts-C#-sur-Unity-depuis-Rider)
 * [Matériel](#Matériel)
 * [Récupération des inputs des 10 boutons pressoirs](#Récupération-des-inputs-des-10-boutons-pressoirs)
-   * [Installation du paquet **Input System**](#Installation-du-paquet-Input System)
+   * [Installation du paquet **Input System**](#Installation-du-paquet-Input-System)
    * [Faire le lien entre Unity et les boutons poussoirs](#Faire-le-lien-entre-Unity-et-les-boutons-poussoirs)
 
 
