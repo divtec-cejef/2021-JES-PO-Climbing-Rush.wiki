@@ -76,7 +76,7 @@ Grâce à la plaque **Generic USB Joystick**, les boutons pressoirs fonctionnent
    * ![Package Input System](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Window_Package_Manager_InputSystem.png)
 
 
-### Faire un lien entre Unity et les boutons
+### Faire le lien entre Unity et les boutons poussoirs
 
 * Dans le projet > **Assets** > **Create** > **Input Actions**
    * Nommez-le **PlayerControls**
@@ -88,7 +88,8 @@ Grâce à la plaque **Generic USB Joystick**, les boutons pressoirs fonctionnent
    * Sur ce champ, dans **Properties** (troisième colonne), un champ **Path** avec une liste déroulante doit figurer
    * Cliquez sur cette dernière, et un bouton **Listen** apparaît
    * Le bouton **Listen** va écouter les ports où il recevra une entrée, donc appuyer sur le premier bouton de votre plaque
-   * Et nom de votre bouton doit apparaître, sélectionnez-le
+   * Et le nom de l'entrée du bouton doit apparaître, sélectionnez-le
    * Répétez les opérations avec les neufs autres boutons restants
+
 
 
