@@ -3,7 +3,7 @@
 * [Environnement de développement](#Environnement-de-développement)
    * [Unity Hub](#Unity-Hub)
    * [Rider (JetBrains)](#Rider-(JetBrains))
-   * [Ouvrir les scripts C# sur Unity depuis Rider](#Ouvrir-les-scripts-C#-sur-Unity-depuis-Rider)
+   * [Ouvrir les scripts C# sur Unity depuis Rider](#Ouvrir-les-scripts-sur-Unity-depuis-Rider)
 * [Matériel](#Matériel)
 * [Récupération des inputs des 10 boutons pressoirs](#Récupération-des-inputs-des-10-boutons-pressoirs)
    * [Installation du paquet **Input System**](#Installation-du-paquet-Input-System)
