@@ -18,10 +18,13 @@ Moteur de jeu, permettant la création et la gestion de contenu 3D
 
 * Créer un compte personnel sur le site d'Unity : [https://unity.com/](https://unity.com/)
 * Télécharger Unity Hub :
-* Se connecter avec notre compte précédement créer sur Unity Hub. 🔴 Attention il ne faut pas être connecté au réseau DIVTEC lors de la connexion du compte sur Unity Hub 
-* Ajouter la version recommandé d'Unity (pour notre part : Unity 2020.3....). 🔴 Attention il ne faut pas être connecté au réseau DIVTEC lors de l'installation de la version sur Unity Hub.
-   * Lancer **Unity Hub**, dans le menu de gauche **Installs**, bouton **ADD** et installer la version recommandé. 🔴 Lors de l'installation de Unity il ne faut pas installer **Visual Studio**, nous utiliserons un autre IDE (_Rider_).
-   * ![Unity Hub installs](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Hub_Installs.png)
+   * Se connecter avec le compte précédement créer sur Unity Hub. 🔴 Attention il ne faut pas être connecté au réseau DIVTEC lors de la connexion du 
+     compte sur Unity Hub 
+   * Ajouter la version recommandé d'Unity (pour notre part : Unity 2020.3....). 🔴 Attention il ne faut pas être connecté au réseau DIVTEC lors de 
+     l'installation de la version sur Unity Hub.
+       * Lancer **Unity Hub**, dans le menu de gauche **Installs**, bouton **ADD** et installer la version recommandé. 🔴 Lors de l'installation de 
+         Unity il ne faut pas installer **Visual Studio**, nous utiliserons un autre IDE (_Rider_).
+       * ![Unity Hub installs](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Hub_Installs.png)
 
 
 ### Rider (JetBrains)
