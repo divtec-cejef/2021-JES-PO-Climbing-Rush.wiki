@@ -5,7 +5,7 @@
    * [Rider (JetBrains)](#Rider-(JetBrains))
    * [Ouvrir les scripts C# sur Unity depuis Rider](#ouvrir-les-scripts-c-sur-unity-depuis-rider)
 * [Matériel](#Matériel)
-* [Récupération des inputs des 10 boutons pressoirs](#Récupération-des-inputs-des-10-boutons-pressoirs)
+* [Récupération des inputs des 10 boutons poussoirs](#Récupération-des-inputs-des-10-boutons-poussoirs)
    * [Installation du paquet **Input System**](#Installation-du-paquet-Input-System)
    * [Faire le lien entre Unity et les boutons poussoirs](#Faire-le-lien-entre-Unity-et-les-boutons-poussoirs)
 
@@ -48,7 +48,7 @@ IDE multiplateforme
 ## Matériel
 
 Liste du matériels : 
-* 10x boutons pressoirs
+* 10x boutons poussoirs
 * 10x câbles pour connecter les boutons à la plaque _Zero Delay Arcade_
 * 1x câble pour connecter la plaque _Zero Delay Arcade_ à un PC
 
@@ -75,11 +75,11 @@ En appuyant sur les boutons physiques, les boutons virtuels de 1 - 5 devrait s'a
 ***
 
 
-## Récupération des inputs des 10 boutons pressoirs
+## Récupération des inputs des 10 boutons poussoirs
 
 ### Installation du paquet **Input System**
 
-Grâce à la plaque **Generic USB Joystick**, les boutons pressoirs fonctionnent comme une manette de jeu. Pour qu'on puisse gérer des actions lorsqu'on appuie sur les boutons on doit installer un package dans Unity.
+Grâce à la plaque **Generic USB Joystick**, les boutons poussoirs fonctionnent comme une manette de jeu. Pour qu'on puisse gérer des actions lorsqu'on appuie sur les boutons on doit installer un package dans Unity.
 
 * Dans le projet Unity : 
    * Dans le menu en haut **Window** > **Package Manager**
