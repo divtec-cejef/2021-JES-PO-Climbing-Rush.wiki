@@ -82,7 +82,7 @@ En appuyant sur les boutons physiques, les boutons virtuels de 1 - 5 devrait s'a
 
 ### Installation du paquet **Input System**
 
-Grâce à la plaque **Generic USB Joystick**, les boutons poussoirs fonctionnent comme une manette de jeu. Pour qu'on puisse gérer des actions lorsqu'on appuie sur les boutons on doit installer un package dans Unity.
+Grâce à la plaque **Zero Delay Arcade**, les boutons poussoirs fonctionnent comme une manette de jeu. Pour qu'on puisse gérer des actions lorsqu'on appuie sur les boutons on doit installer un package dans Unity.
 
 * Dans le projet Unity : 
    * Dans le menu en haut **Window** > **Package Manager**
@@ -108,4 +108,24 @@ Grâce à la plaque **Generic USB Joystick**, les boutons poussoirs fonctionnent
    * Répétez les opérations avec les neufs autres boutons restants
    * ![All buttons](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Control_Gameplay_buttons.png)
 
+
+### Scrpit pour bouger le personnage avec les boutons
+
+Pour faire bouger le personnage, il faudra pouvoir appeler les 8 boutons qu'on vient au préalable de configurer dans **Input System**. Pour ce faire nous créons un script qui appelle une fonction qui fait monter le joueur lorsqu'on presse sur un des quatre boutons.
+
+* Créer un script 
+   * Clique droit >> Create >> C# Script
+   * Rennomer ce script **MovePlayer**
+   * Ouvrez le script (double clique dessus)
+* Créer la méthode **Awake**, insérer le code suivant dedans : 
+   * `void Awake()`                                                                         
+    `{`                                                                                  
+        ` controls = new PlayerControls();`                                                  
+        `controls.Gameplay.P1_RedButton.performed += ctx => __méthodeARemplacer__ ;`       
+        `controls.Gameplay.P1_BlueButton.performed += ctx => __méthodeARemplacer__ ;`     
+        `controls.Gameplay.P1_GreenButton.performed += ctx => __méthodeARemplacer__ ;`     
+        `controls.Gameplay.P1_YellowButton.performed += ctx => __méthodeARemplacer__ ;`  
+        `controls.Gameplay.P1_PurpleButton.performed += ctx => __méthodeARemplacer__ ;`  
+    `}`                                                                                       
+* Créer une méthode qui sera appelé à chaque fois qu'on appuiera sur les boutons, remplacer __méthodeARemplacer__ par le nom de votre méthode à appeler.
 
