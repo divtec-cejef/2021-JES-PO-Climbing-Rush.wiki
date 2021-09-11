@@ -150,4 +150,4 @@ Nous utilisons un **Arduino Uno** qui a pour but de faire l'interface entre **Un
 
 L'arduino comporte une plaque **Grove Base Shield V2.0**, sur laquelle est branchée les huit anneaux LEDs avec une cable de 2 mètre chacun.
 
-
+Le code de l'arduino se trouve dans **Main>>CodeArduino**
