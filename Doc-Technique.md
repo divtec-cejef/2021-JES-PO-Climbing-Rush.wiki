@@ -9,7 +9,7 @@
    * [Installation du paquet **Input System**](#Installation-du-paquet-Input-System)
    * [Faire le lien entre Unity et les boutons poussoirs](#Faire-le-lien-entre-Unity-et-les-boutons-poussoirs)
    * [Scrpit pour bouger le personnage avec les boutons](#Scrpit-pour-bouger-le-personnage-avec-les-boutons)
-* [Arduino (Anneaux lumineux)](#Arduino-(Anneaux-lumineux-))
+* [Arduino (Anneaux lumineux)](#Arduino-(Anneaux-lumineux))
 
 ## Environnement de développement
 
