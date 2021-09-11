@@ -28,7 +28,7 @@ Moteur de jeu, permettant la création et la gestion de contenu 3D
        * ![Unity Hub installs](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Hub_Installs.png)
 
 
-### Rider (JetBrains)
+### Rider | JetBrains
 
 IDE multiplateforme
 
@@ -144,7 +144,7 @@ Pour faire bouger le personnage, il faudra pouvoir appeler les 8 boutons qu'on v
 
 
 
-## Arduino (Anneaux lumineux)
+## Arduino | Anneaux lumineux
 
 Nous utilisons un **Arduino Uno** qui a pour but de faire l'interface entre **Unity** et les **anneaux lumineux**. Depuis Unity nous envoyons sur le __Port série__ de l'arduino quel anneau et quelle couleur doit s'afficher.
 
