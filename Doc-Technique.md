@@ -128,4 +128,12 @@ Pour faire bouger le personnage, il faudra pouvoir appeler les 8 boutons qu'on v
         `controls.Gameplay.P1_PurpleButton.performed += ctx => __méthodeARemplacer__ ;`  
     `}`                                                                                       
 * Créer une méthode qui sera appelé à chaque fois qu'on appuiera sur les boutons, remplacer __méthodeARemplacer__ par le nom de votre méthode à appeler.
-
+* Il faut aussi ajouter deux méthodes en plus que Unity appellera automatiquement au démarrage du jeu, pour que les boutons soient actifs :   
+   * ` void OnEnable()`    
+     `{`  
+         `controls.Gameplay.Enable();`  
+     `}`  
+     `void OnDisable()`  
+     `{`   
+         `controls.Gameplay.Disable();`  
+     `}`   
