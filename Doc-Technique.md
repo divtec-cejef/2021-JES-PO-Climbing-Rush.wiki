@@ -2,14 +2,14 @@
 
 * [Environnement de développement](#Environnement-de-développement)
    * [Unity Hub](#Unity-Hub)
-   * [Rider | JetBrains](#Rider-|-JetBrains)
+   * [Rider / JetBrains](#Rider-/-JetBrains)
    * [Ouvrir les scripts C# sur Unity depuis Rider](#ouvrir-les-scripts-c-sur-unity-depuis-rider)
 * [Matériel](#Matériel)
 * [Récupération des inputs des 10 boutons poussoirs](#Récupération-des-inputs-des-10-boutons-poussoirs)
    * [Installation du paquet **Input System**](#Installation-du-paquet-Input-System)
    * [Faire le lien entre Unity et les boutons poussoirs](#Faire-le-lien-entre-Unity-et-les-boutons-poussoirs)
    * [Scrpit pour bouger le personnage avec les boutons](#Scrpit-pour-bouger-le-personnage-avec-les-boutons)
-* [Arduino | Anneaux lumineux](#Arduino-|-Anneaux-lumineux)
+* [Arduino / Anneaux lumineux](#Arduino-/-Anneaux-lumineux)
 
 ## Environnement de développement
 
@@ -28,7 +28,7 @@ Moteur de jeu, permettant la création et la gestion de contenu 3D
        * ![Unity Hub installs](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Hub_Installs.png)
 
 
-### Rider | JetBrains
+### Rider / JetBrains
 
 IDE multiplateforme
 
@@ -144,7 +144,7 @@ Pour faire bouger le personnage, il faudra pouvoir appeler les 8 boutons qu'on v
 
 
 
-## Arduino | Anneaux lumineux
+## Arduino / Anneaux lumineux
 
 Nous utilisons un **Arduino Uno** qui a pour but de faire l'interface entre **Unity** et les **anneaux lumineux**. Depuis Unity nous envoyons sur le __Port série__ de l'arduino quel anneau et quelle couleur doit s'afficher.
 
