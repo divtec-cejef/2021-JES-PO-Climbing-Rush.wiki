@@ -2,14 +2,14 @@
 
 * [Environnement de développement](#Environnement-de-développement)
    * [Unity Hub](#Unity-Hub)
-   * [Rider (JetBrains)](#Rider-(JetBrains))
+   * [Rider | JetBrains](#Rider-|-JetBrains)
    * [Ouvrir les scripts C# sur Unity depuis Rider](#ouvrir-les-scripts-c-sur-unity-depuis-rider)
 * [Matériel](#Matériel)
 * [Récupération des inputs des 10 boutons poussoirs](#Récupération-des-inputs-des-10-boutons-poussoirs)
    * [Installation du paquet **Input System**](#Installation-du-paquet-Input-System)
    * [Faire le lien entre Unity et les boutons poussoirs](#Faire-le-lien-entre-Unity-et-les-boutons-poussoirs)
    * [Scrpit pour bouger le personnage avec les boutons](#Scrpit-pour-bouger-le-personnage-avec-les-boutons)
-* [Arduino (Anneaux lumineux)](#Arduino-(Anneaux-lumineux))
+* [Arduino | Anneaux lumineux](#Arduino-|-Anneaux-lumineux)
 
 ## Environnement de développement
 
