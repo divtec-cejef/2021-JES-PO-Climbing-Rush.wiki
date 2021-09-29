@@ -151,6 +151,7 @@ Nous utilisons un **Arduino Uno** qui a pour but de faire l'interface entre **Un
 L'arduino comporte une plaque **Grove Base Shield V2.0**, sur laquelle est branchée les huit anneaux LEDs avec un cable de 2 mètre chacun.
 
 Pour pouvoir utiliser l'arduino, nous devons installer un IDE. Pour notre part, nous utilisons Arduino IDE, ci-dessous le lien pour le télécharger : 
+
 [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software) prenez le **Windows Win 7 and newer**.
 
 Le code de l'arduino se trouve dans `Main > CodeArduino`
