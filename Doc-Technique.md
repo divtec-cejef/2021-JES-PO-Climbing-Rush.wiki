@@ -98,7 +98,7 @@ Grâce à la plaque **Zero Delay Arcade**, les boutons poussoirs fonctionnent co
    * Nommez-le **PlayerControls**
 * Ouvrez-le, et ajouter **Action Maps** à l'aide du petit bouton **+**
    * Nommez-le **Gameplay**
-* Dans la deuxième colonne une action s'est créee
+* Dans la deuxième colonne une action s'est créée
    * Rennomez-la en **Button1**
    * Faites descendre la petite flèche, un champ **<No Binding>** doit apparaître
    * Sur ce champ, dans **Properties** (troisième colonne), un champ **Path** avec une liste déroulante doit figurer
