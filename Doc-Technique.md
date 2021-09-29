@@ -148,6 +148,8 @@ Pour faire bouger le personnage, il faudra pouvoir appeler les 8 boutons qu'on v
 
 Nous utilisons un **Arduino Uno** qui a pour but de faire l'interface entre **Unity** et les **anneaux lumineux**. Depuis Unity nous envoyons sur le __Port série__ de l'arduino quel anneau et quelle couleur doit s'afficher.
 
-L'arduino comporte une plaque **Grove Base Shield V2.0**, sur laquelle est branchée les huit anneaux LEDs avec une cable de 2 mètre chacun.
+L'arduino comporte une plaque **Grove Base Shield V2.0**, sur laquelle est branchée les huit anneaux LEDs avec un cable de 2 mètre chacun.
+
+Pour pouvoir utiliser l'arduino, nous devons installer un IDE. Pour notre part, nous utilisons Arduino IDE.
 
 Le code de l'arduino se trouve dans `Main > CodeArduino`
