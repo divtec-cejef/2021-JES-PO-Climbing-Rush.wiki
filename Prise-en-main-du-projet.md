@@ -1,6 +1,10 @@
 # Introduction
 Cette prise en main du projet servira à comprendre et à manipuler les différentes technologies utilisées.
 
+# Technologies utilisées
+* Arduino
+* Delay Aracade Zero
+
 # Inventaire 
 * x1 PC de production
 * x1 Arduino
