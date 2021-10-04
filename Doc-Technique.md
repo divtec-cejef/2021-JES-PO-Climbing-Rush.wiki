@@ -6,6 +6,7 @@
    * [Rider](#Rider)
       * [Ouvrir les scripts C# sur Unity depuis Rider](#ouvrir-les-scripts-c-sharp-sur-rider-depuis-unity)
 * [Matériel](#Matériel)
+* [Connecter les boutons à la plaque zero delay arcade](#connecter-les-boutons-à-la-plaque-zero-delay-arcade)
 * [Récupération des inputs des 10 boutons poussoirs](#Récupération-des-inputs-des-10-boutons-poussoirs)
    * [Installation du paquet **Input System**](#Installation-du-paquet-Input-System)
    * [Faire le lien entre Unity et les boutons poussoirs](#Faire-le-lien-entre-Unity-et-les-boutons-poussoirs)
