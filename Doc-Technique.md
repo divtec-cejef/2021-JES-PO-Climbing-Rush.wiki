@@ -29,6 +29,10 @@ Moteur de jeu, permettant la création et la gestion de contenu 3D
 
 ### Créer un projet sur Unity Hub
 
+* Une fois **Unity Hub** ouvert, dans le volet de gauche, sélectionner **Projects** et cliquer sur **NEW** 
+* Choisissez un **Templates 3D**
+* Nommer le projet et choisissez un emplacement où il sera sauvegarder
+
 ![](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/nouveauProjetUnityHub.png)
 
 
