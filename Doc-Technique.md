@@ -65,10 +65,16 @@ IDE multiplateforme sur lequel nous coderons.
 ## Matériel
 
 Liste du matériels : 
-* 10x boutons poussoirs
-* 10x câbles pour connecter les boutons à la plaque _Zero Delay Arcade_
-* 1x câble pour connecter la plaque _Zero Delay Arcade_ à un PC
+* 8x Boutons poussoirs
+* 8x Câbles pour connecter les boutons à la plaque _Zero Delay Arcade_
+* 1x Câble pour connecter la plaque _Zero Delay Arcade_ à un PC
+* 1x _Arduino Uno_
+* 8x _Anneaux LED's_
+* 8x Câbles pour connecter les LED's à l'arduino
 
+***
+
+## Connecter les boutons à la plaque Zero Delay Arcade
 Nous utilisons la plaque _Zero Delay Arcade_ qui permet de faire l'interface entre le PC et les boutons. La plaque se connecte en USB au PC. 
 
 Voici comment connecter les boutons à la plaque : 
