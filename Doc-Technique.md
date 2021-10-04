@@ -12,6 +12,7 @@
    * [Scrpit pour bouger le personnage avec les boutons](#Scrpit-pour-bouger-le-personnage-avec-les-boutons)
 * [Arduino](#Arduino)
    * [Brancher les LED's à l'arduino](#Brancher-les-LEDs-à-larduino)
+   * [Coder l'arduino](#Coder-larduino)
 
 ## Environnement de développement
 
