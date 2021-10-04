@@ -27,6 +27,9 @@ Moteur de jeu, permettant la création et la gestion de contenu 3D
          Unity il ne faut pas installer **Visual Studio**, nous utiliserons un autre IDE (_Rider_).
        * ![Unity Hub installs](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Hub_Installs.png)
 
+### Créer un projet sur Unity Hub
+
+
 
 ### Rider
 
