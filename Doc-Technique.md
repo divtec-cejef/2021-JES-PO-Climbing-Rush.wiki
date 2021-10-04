@@ -38,7 +38,7 @@ IDE multiplateforme
 * Se connecter avec son compte JetBrains lors du premier démarrage ou activer la licence d'essai de 30 jours
 
 
-### Ouvrir les scripts C# sur Unity depuis Rider 
+### Ouvrir les scripts C# sur Rider depuis Unity 
 
 * Dans un projet Unity suivre les étapes suivantes :
 * Edit > Preferences > Exertnal Tools
