@@ -4,7 +4,7 @@
    * [Unity Hub](#Unity-Hub)
    * [Créer un nouveau projet](#Créer-un-projet-sur-Unity-Hub)
    * [Rider](#Rider)
-   * [Ouvrir les scripts C# sur Unity depuis Rider](#ouvrir-les-scripts-c-sur-unity-depuis-rider)
+      * [Ouvrir les scripts C# sur Unity depuis Rider](#ouvrir-les-scripts-c-sharp-sur-rider-depuis-unity)
 * [Matériel](#Matériel)
 * [Récupération des inputs des 10 boutons poussoirs](#Récupération-des-inputs-des-10-boutons-poussoirs)
    * [Installation du paquet **Input System**](#Installation-du-paquet-Input-System)
@@ -33,6 +33,7 @@ Moteur de jeu, permettant la création et la gestion de contenu 3D
 * Une fois **Unity Hub** ouvert, dans le volet de gauche, sélectionner **Projects** et cliquer sur **NEW** 
 * Choisissez un **Templates 3D**
 * Nommer le projet et choisissez un emplacement où il sera sauvegarder
+* Terminer la création du projet en cliquant sur **CREATE**
 
 ![](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/nouveauProjetUnityHub.png)
 
@@ -40,7 +41,7 @@ Moteur de jeu, permettant la création et la gestion de contenu 3D
 
 ### Rider
 
-IDE multiplateforme
+IDE multiplateforme sur lequel nous coderons.
 
 * Télécharger Rider depuis ce lien : [https://www.jetbrains.com/rider/](https://www.jetbrains.com/rider/)
 * Installer Rider avec les paramètres par défaut
@@ -48,7 +49,7 @@ IDE multiplateforme
 * Se connecter avec son compte JetBrains lors du premier démarrage ou activer la licence d'essai de 30 jours
 
 
-### Ouvrir les scripts C# sur Rider depuis Unity 
+#### Ouvrir les scripts C sharp sur Rider depuis Unity 
 
 * Dans un projet Unity suivre les étapes suivantes :
 * Edit > Preferences > Exertnal Tools
@@ -79,7 +80,7 @@ Voici comment connecter les boutons à la plaque :
 
 La carte se fait reconnecter automatiquement par Windows. Pour vérifier cela il suffit d'aller voir les propriétés de cette dernière :
 * WIN + R 
-* Saisir dans la boîte de dialogue qui a apparut : _joy.cpl_
+* Saisir dans la boîte de dialogue qui est apparu : _joy.cpl_
 * Sélectionner **Generic USB Joystick** 
 * Propriétés
 
@@ -93,7 +94,7 @@ En appuyant sur les boutons physiques, les boutons virtuels de 1 - 5 devrait s'a
 
 ### Installation du paquet **Input System**
 
-Grâce à la plaque **Zero Delay Arcade**, les boutons poussoirs fonctionnent comme une manette de jeu. Pour qu'on puisse gérer des actions lorsqu'on appuie sur les boutons on doit installer un package dans Unity.
+Grâce à la plaque **Zero Delay Arcade**, les boutons poussoirs fonctionnent comme une manette de jeu. Pour gérer des actions lorsqu'on appuie sur les boutons, on doit installer un package dans Unity.
 
 * Dans le projet Unity : 
    * Dans le menu en haut **Window** > **Package Manager**
@@ -116,7 +117,7 @@ Grâce à la plaque **Zero Delay Arcade**, les boutons poussoirs fonctionnent co
    * Le bouton **Listen** va écouter les ports où il recevra une entrée, donc appuyer sur le premier bouton de votre plaque
    * Et le nom de l'entrée du bouton doit apparaître, sélectionnez-le
    * ![Button listen](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Control_Gameplay_listen_button.png)
-   * Répétez les opérations avec les neufs autres boutons restants
+   * Répétez les opérations avec les boutons restants
    * ![All buttons](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Control_Gameplay_buttons.png)
 
 
@@ -139,7 +140,7 @@ Pour faire bouger le personnage, il faudra pouvoir appeler les 8 boutons qu'on v
         `controls.Gameplay.P1_PurpleButton.performed += ctx => __méthodeARemplacer__ ;`  
     `}`                                                                                       
 * Créer une méthode qui sera appelé à chaque fois qu'on appuiera sur les boutons, remplacer __méthodeARemplacer__ par le nom de votre méthode à appeler.
-* Il faut aussi ajouter deux méthodes en plus que Unity appellera automatiquement au démarrage du jeu, pour que les boutons soient actifs :   
+* Il faut aussi ajouter deux méthodes en plus que Unity appellera automatiquement au démarrage du jeu, pour que les boutons soient initialisés :   
    * ` void OnEnable()`    
      `{`  
          `controls.Gameplay.Enable();`  
@@ -165,3 +166,11 @@ Pour pouvoir utiliser l'arduino, nous devons installer un IDE. Pour notre part, 
 [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software) prenez le **Windows Win 7 and newer**.
 
 Le code de l'arduino se trouve dans `Main > CodeArduino`
+
+### Brancher les LED's à l'arduino
+
+Les câbles doivent être branchés dans un ordre précis à l'arduino. 
+* Le premier bouton doit être branché au connecteur **A0**
+* Les boutons restants doivent être branchés de façon croissante depuis le connecteur **D2** jusqu'au connecteur **D8**
+
+
