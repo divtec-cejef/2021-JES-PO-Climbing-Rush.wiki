@@ -2,6 +2,7 @@
 
 * [Environnement de développement](#Environnement-de-développement)
    * [Unity Hub](#Unity-Hub)
+   * [Créer un nouveau projet](#Créer-un-projet-sur-Unity-Hub)
    * [Rider](#Rider)
    * [Ouvrir les scripts C# sur Unity depuis Rider](#ouvrir-les-scripts-c-sur-unity-depuis-rider)
 * [Matériel](#Matériel)
