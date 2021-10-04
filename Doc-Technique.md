@@ -11,7 +11,7 @@
    * [Faire le lien entre Unity et les boutons poussoirs](#Faire-le-lien-entre-Unity-et-les-boutons-poussoirs)
    * [Scrpit pour bouger le personnage avec les boutons](#Scrpit-pour-bouger-le-personnage-avec-les-boutons)
 * [Arduino](#Arduino)
-   * [Brancher les LED's à l'arduino](Brancher-les-LED's-à-l'arduino)
+   * [Brancher les LED's à l'arduino](Brancher-les-LED-'-s-à-l-'-arduino)
 
 ## Environnement de développement
 
