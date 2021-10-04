@@ -68,8 +68,8 @@ Liste du matériels :
 * 8x Boutons poussoirs
 * 8x Câbles pour connecter les boutons à la plaque _Zero Delay Arcade_
 * 1x Câble pour connecter la plaque _Zero Delay Arcade_ à un PC
-* 1x _Arduino Uno_
-* 8x _Anneaux LED's_
+* 1x Arduino Uno
+* 8x Anneaux LED's
 * 8x Câbles pour connecter les LED's à l'arduino
 
 ***
@@ -79,9 +79,9 @@ Nous utilisons la plaque _Zero Delay Arcade_ qui permet de faire l'interface ent
 
 Voici comment connecter les boutons à la plaque : 
 
-* Brancher les fils aux boutons (répétez 5 fois)
+* Brancher les fils aux boutons (répétez 4 fois)
 * ![Brancher les fils aux boutons](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Connection_boutons_fils.jpg)
-* Connecter les boutons à la plaque et le câble USB
+* Connecter les boutons à la plaque, **bouton 1** au **connecteur 1**, **bouton 2** au **connecteur 2**, ainsi de suite
 * ![Brancher les boutons et le câble USB sur la plaque USB Joystick](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Board_USB_Joystick.png)
 * Connecter le port USB de la carte sur un PC
 
@@ -92,7 +92,7 @@ La carte se fait reconnecter automatiquement par Windows. Pour vérifier cela il
 * Sélectionner **Generic USB Joystick** 
 * Propriétés
 
-En appuyant sur les boutons physiques, les boutons virtuels de 1 - 5 devrait s'allumer en rouge.
+En appuyant sur les boutons physiques, les boutons virtuels de 1 - 4 devrait s'allumer en rouge.
 
 
 ***
