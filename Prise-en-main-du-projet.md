@@ -34,6 +34,6 @@ Il faudra installer les logiciels suivants (se référencer à  la doc technique
 ![Create cube unity](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Create_Cube_Unity.png)
 
 
-* Ajouter un 
+* Ajouter un **Material** au cube, il permet au cube de prendre une couleur si on change la couleur du **Material**. Clique droit dans **Assets** >> **Create** >> **Material**. Un **Material** se crée, glissez-le sur le cube depuis la scène.
 * Ajouter un script au cube
 
