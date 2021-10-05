@@ -10,6 +10,7 @@ Cette prise en main du projet servira à comprendre et à manipuler les différe
 * x1 Arduino
 * x1 Plaque zero delay arcade
 * x4 Boutons
+* x4 Anneaux LED's (seeed Grove - RGB LED Ring 24x)
 
 # Logiciels
 Il faudra installer les logiciels suivants (se référencer à  la doc technique en cliquant sur les liens ci-dessous) :
