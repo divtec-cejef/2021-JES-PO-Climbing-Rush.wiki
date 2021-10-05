@@ -26,5 +26,5 @@ Il faudra installer les logiciels suivants (se référencer à  la doc technique
 * Connecter la plaque zero delay arcade au pc
 
 # Créer un projet sur Unity
-Pour la création d'un projet se référencer 
+[Création d'un projet Unity](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#cr%C3%A9er-un-projet-sur-unity-hub)
 
