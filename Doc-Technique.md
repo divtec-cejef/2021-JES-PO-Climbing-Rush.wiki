@@ -99,7 +99,7 @@ En appuyant sur les boutons physiques, les boutons virtuels de 1 - 4 devrait s'a
 ***
 
 
-## Récupération des inputs des 8boutons poussoirs
+## Récupération des inputs des 8 boutons poussoirs
 
 ### Installation du paquet **Input System**
 
@@ -129,6 +129,7 @@ Grâce à la plaque **Zero Delay Arcade**, les boutons poussoirs fonctionnent co
    * Répétez les opérations avec les boutons restants
    * ![All buttons](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Control_Gameplay_buttons.png)
 
+Avant de fermer cette fenêtre, il faut respectivement attribuer ces touches en C#, pour ce faire il suffit de cocher la case **Generate C# Class** et ensuite **Apply**.
 
 ### Script pour bouger le personnage avec les boutons
 
