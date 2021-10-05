@@ -184,7 +184,11 @@ Les câbles doivent être branchés dans un ordre précis à l'arduino.
 ![Grove Base Shield V2](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Plaque_Grove_Base_Shield_V2.jpg)
 
 ### Coder l'arduino
-Le code de l'arduino se trouve dans la branche [CodeArduino](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/tree/CodeArduino), téléchargez-le, dézippez-le, à l'intérieur doit se trouver le code pour allumer les LED's des anneaux. Ouvrez-le avec l'IDE arduino, une fois ouvert suivez les étapes suivantes : 
+Pour allumer les LED's il faut une librarie externe d'arduino, téléchargez-la sur le github en cliquant sur le rectangle en vert **Code**, et cliquez sur **Download Zip** : [https://wiki.seeedstudio.com/How_to_install_Arduino_Library/](https://wiki.seeedstudio.com/How_to_install_Arduino_Library/)
+
+Pour ajouter la librairie qu'on vient de télécharger il suffit de suivre le tuto suivant : [https://wiki.seeedstudio.com/How_to_install_Arduino_Library/](https://wiki.seeedstudio.com/How_to_install_Arduino_Library/)
+
+Une fois que vous avez importer la librairie, le code de l'arduino se trouve dans la branche [CodeArduino](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/tree/CodeArduino), téléchargez-le, dézippez-le, à l'intérieur doit se trouver le code pour allumer les LED's des anneaux. Ouvrez-le avec l'IDE arduino, une fois ouvert suivez les étapes suivantes : 
 * Dans l'onglet **Outils** vérifier que le **Type de carte** est égal à : **Arduino Uno**, si ce n'est pas le cas, choisissez-le dans la liste déroulante.
 * Dans l'onglet **Outils** sélectionnez le **Port** qui apparaît et retenez le numéro du **Port**, si aucun port ne s'affiche retirer l'arduino et rebranchez-le. Répétez l'opération.
 * Une fois que le port a été spécifié, téléversez le code sur l'arduino, à l'aide de la flèche qui va vers la droite en haut à gauche.
