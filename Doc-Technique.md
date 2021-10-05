@@ -69,7 +69,7 @@ Liste du matériels :
 * 8x Boutons poussoirs
 * 8x Câbles pour connecter les boutons à la plaque _Zero Delay Arcade_
 * 1x Arduino Uno
-* 8x Anneaux LED's
+* 8x Anneaux LED's (seeed Grove - RGB LED Ring (24x)
 * 8x Câbles pour connecter les LED's à l'arduino
 
 ***
@@ -171,7 +171,9 @@ L'arduino comporte une plaque **Grove Base Shield V2.0**, sur laquelle est branc
 
 Pour pouvoir utiliser l'arduino, nous devons installer un IDE. Pour notre part, nous utilisons Arduino IDE, ci-dessous le lien pour le télécharger : 
 
-[https://www.arduino.cc/en/software](https://www.arduino.cc/en/software) prenez le **Windows Win 7 and newer**.
+[https://www.arduino.cc/en/software](https://www.arduino.cc/en/software) prenez la version **Windows Win 7 and newer**.
+
+![Version de téléchargement du IDE Arduino](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/DownloadArduinoIDE.png)
 
 ### Brancher les LED's à l'arduino
 
