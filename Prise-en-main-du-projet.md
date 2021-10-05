@@ -31,7 +31,7 @@ Il faudra installer les logiciels suivants (se référencer à  la doc technique
 # Ajouter un objet
 * Ajouter un cube, pour ce faire, cliquer sur le petit **+**, positionnez-vous sur **3D Object** et dans la liste déroulante cliquez sur **Cube**. Un cube apparaît dans la scène. 
 
-
+![Create cube unity](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Create_Cube_Unity.png)
 
 
 * Ajouter un 
