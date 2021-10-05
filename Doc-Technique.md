@@ -185,7 +185,7 @@ Les câbles doivent être branchés dans un ordre précis à l'arduino.
 ![Grove Base Shield V2](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Plaque_Grove_Base_Shield_V2.jpg)
 
 ### Coder l'arduino
-Pour allumer les LED's il faut une librarie externe d'arduino, téléchargez-la sur le github en cliquant sur le rectangle en vert **Code**, et cliquez sur **Download Zip** : [https://wiki.seeedstudio.com/How_to_install_Arduino_Library/](https://wiki.seeedstudio.com/How_to_install_Arduino_Library/)
+Pour allumer les LED's il faut une librarie externe d'arduino, téléchargez-la sur le github en cliquant sur le rectangle en vert **Code**, et cliquez sur **Download Zip** : [https://github.com/Seeed-Studio/Seeed_LED_Ring/](https://github.com/Seeed-Studio/Seeed_LED_Ring)
 
 Pour ajouter la librairie qu'on vient de télécharger il suffit de suivre le tuto suivant : [https://wiki.seeedstudio.com/How_to_install_Arduino_Library/](https://wiki.seeedstudio.com/How_to_install_Arduino_Library/)
 
