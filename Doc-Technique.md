@@ -178,8 +178,8 @@ Pour pouvoir utiliser l'arduino, nous devons installer un IDE. Pour notre part, 
 ### Brancher les LED's à l'arduino
 
 Les câbles doivent être branchés dans un ordre précis à l'arduino. 
-* Le premier bouton doit être branché au connecteur **A0**
-* Les boutons restants doivent être branchés de façon croissante depuis le connecteur **D2** jusqu'au connecteur **D8**
+* Le premier anneau LED's doit être branché au connecteur **A0**
+* Les anneaux LED's restants doivent être branchés de façon croissante depuis le connecteur **D2** jusqu'au connecteur **D8**
 
 ![Grove Base Shield V2](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Plaque_Grove_Base_Shield_V2.jpg)
 
