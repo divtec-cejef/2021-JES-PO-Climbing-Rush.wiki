@@ -28,3 +28,7 @@ Il faudra installer les logiciels suivants (se référencer à  la doc technique
 # Créer un projet sur Unity
 [Création d'un projet Unity](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#cr%C3%A9er-un-projet-sur-unity-hub)
 
+# Ajouter un objet
+* Ajouter un cube
+* Ajouter un script au cube
+
