@@ -194,5 +194,10 @@ Une fois que vous avez importer la librairie, le code de l'arduino se trouve dan
 * Une fois que le port a été spécifié, téléversez le code sur l'arduino, à l'aide de la flèche qui va vers la droite en haut à gauche.
 
 
+### Relier l'arduino et Unity
+
+Pour pouvoir contrôler l'arduino depuis Unity, il faut modifier quelques paramètres.
+Dans un projet Unity, **Edit** >> **Project settings**, dans la liste déroulante à droite, se positionner sur **Player**, descendez jusqu'à voir apparaître la section **Configuration**. Modifiez **Api Compatibility Level**, en le changeant en **.NET 4.x**.
+
 
 
