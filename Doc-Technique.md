@@ -35,7 +35,7 @@ Moteur de jeu, permettant la création et la gestion de contenu 3D
 
 * Une fois **Unity Hub** ouvert, dans le volet de gauche, sélectionner **Projects** et cliquer sur **NEW** 
 * Choisissez un **Templates 3D**
-* Nommer le projet et choisissez un emplacement où il sera sauvegarder
+* Nommer le projet et choisissez un emplacement où il sera sauvegardé
 * Terminer la création du projet en cliquant sur **CREATE**
 
 ![](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/nouveauProjetUnityHub.png)
@@ -68,7 +68,6 @@ IDE multiplateforme sur lequel nous coderons.
 Liste du matériels : 
 * 8x Boutons poussoirs
 * 8x Câbles pour connecter les boutons à la plaque _Zero Delay Arcade_
-* 1x Câble pour connecter la plaque _Zero Delay Arcade_ à un PC
 * 1x Arduino Uno
 * 8x Anneaux LED's
 * 8x Câbles pour connecter les LED's à l'arduino
@@ -99,7 +98,7 @@ En appuyant sur les boutons physiques, les boutons virtuels de 1 - 4 devrait s'a
 ***
 
 
-## Récupération des inputs des 10 boutons poussoirs
+## Récupération des inputs des 8boutons poussoirs
 
 ### Installation du paquet **Input System**
 
@@ -123,7 +122,7 @@ Grâce à la plaque **Zero Delay Arcade**, les boutons poussoirs fonctionnent co
    * Faites descendre la petite flèche, un champ **<No Binding>** doit apparaître
    * Sur ce champ, dans **Properties** (troisième colonne), un champ **Path** avec une liste déroulante doit figurer
    * Cliquez sur cette dernière, et un bouton **Listen** apparaît
-   * Le bouton **Listen** va écouter les ports où il recevra une entrée, donc appuyer sur le premier bouton de votre plaque
+   * Le bouton **Listen** va écouter les ports où il recevra une entrée, appuyer sur le premier bouton de votre plaque
    * Et le nom de l'entrée du bouton doit apparaître, sélectionnez-le
    * ![Button listen](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Control_Gameplay_listen_button.png)
    * Répétez les opérations avec les boutons restants
