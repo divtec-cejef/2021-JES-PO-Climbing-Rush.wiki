@@ -199,5 +199,21 @@ Une fois que vous avez importer la librairie, le code de l'arduino se trouve dan
 Pour pouvoir contrôler l'arduino depuis Unity, il faut modifier quelques paramètres.
 Dans un projet Unity, **Edit** >> **Project settings**, dans la liste déroulante à droite, se positionner sur **Player**, descendez jusqu'à voir apparaître la section **Configuration**. Modifiez **Api Compatibility Level**, en le changeant en **.NET 4.x**.
 
+![Api compatibility level](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Project_Settings_Player_API_Compatibility_Level.png)
+
+Pour l'instant on permet juste à Unity de communiquer sur le **Port Série**, sur lequel on va communiquer avec l'arduino.
+
+Pour pouvoir gérer l'arduino depuis Unity, il faut créer un **Script C#**, intialiser l'arduino avec le code suivant : 
+
+`private SerialPort dataStream = New SerialPort("COM5", 9600")`
+
+Remplacer le *COM5* par le port que vous avez attribué à l'arduino dans l'IDE.
+
+Avant de pouvoir communiquer avec l'arduino il faut ouvrir le **Port** avec le code suivant dans la méthode **Start()** : 
+`dataStream.open();`
+
+Pour communiquer avec l'arduino il suffit juste d'écrire sur sa console avec le code suivant : 
+`dataStream.WriteLine("le message");`
+
 
 
