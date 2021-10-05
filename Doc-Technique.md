@@ -210,9 +210,11 @@ Pour pouvoir gérer l'arduino depuis Unity, il faut créer un **Script C#**, int
 Remplacer le *COM5* par le port que vous avez attribué à l'arduino dans l'IDE.
 
 Avant de pouvoir communiquer avec l'arduino il faut ouvrir le **Port** avec le code suivant dans la méthode **Start()** : 
+
 `dataStream.open();`
 
 Pour communiquer avec l'arduino il suffit juste d'écrire sur sa console avec le code suivant : 
+
 `dataStream.WriteLine("le message");`
 
 
