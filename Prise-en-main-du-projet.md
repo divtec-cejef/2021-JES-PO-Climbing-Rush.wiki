@@ -29,6 +29,10 @@ Il faudra installer les logiciels suivants (se référencer à  la doc technique
 [Création d'un projet Unity](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#cr%C3%A9er-un-projet-sur-unity-hub)
 
 # Ajouter un objet
-* Ajouter un cube
+* Ajouter un cube, pour ce faire, cliquer sur le petit **+**, positionnez-vous sur **3D Object** et dans la liste déroulante cliquez sur **Cube**. Un cube apparaît dans la scène. 
+
+
+
+* Ajouter un 
 * Ajouter un script au cube
 
