@@ -8,6 +8,7 @@ Cette prise en main du projet servira à comprendre et à manipuler les différe
 # Inventaire 
 * x1 PC de production
 * x1 Arduino
+* x1 Plaque Grove Base Shield V2.0,
 * x1 Plaque zero delay arcade
 * x4 Boutons
 * x4 Anneaux LED's (seeed Grove - RGB LED Ring 24x)
