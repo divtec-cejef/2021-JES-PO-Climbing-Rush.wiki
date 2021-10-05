@@ -3,7 +3,7 @@ Cette prise en main du projet servira à comprendre et à manipuler les différe
 
 # Technologies utilisées
 * Arduino
-* Delay Aracade Zero
+* Zero Delay Arcade
 
 # Inventaire 
 * x1 PC de production
@@ -20,6 +20,11 @@ Il faudra installer les logiciels suivants (se référencer à  la doc technique
 * Arduino IDE : [https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#arduino](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/wiki/Doc-Technique#arduino)
 
 # Mise en place du matériel
-* Brancher les câbles dont les couleurs des fils sont : **noirs**, **rouges**, **jaunes** et **blancs** à l'Arduino en suivant 
+* Brancher les câbles dont les couleurs des fils sont : **noirs**, **rouges**, **jaunes** et **blancs** à l'Arduino
+* Brancher les câbles dont les couleurs des fils sont : **jaunes**, **orange** à la plaque zero delay arcade 
 * Connecter l'Arduino au pc
-* Connecter la plaque zero delay
+* Connecter la plaque zero delay arcade au pc
+
+# Créer un projet sur Unity
+Pour la création d'un projet se référencer 
+
