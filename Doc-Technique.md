@@ -195,7 +195,8 @@ Dans un projet Unity, **Edit** >> **Project settings**, dans la liste déroulant
 
 Pour l'instant on permet juste à Unity de communiquer sur le **Port Série**, sur lequel on va communiquer avec l'arduino.
 
-Pour pouvoir gérer l'arduino depuis Unity, il faut créer un **Script C#**, intialiser l'arduino avec le code suivant : 
+Pour pouvoir gérer l'arduino depuis Unity, il suffit de remplacer dans la classe qu'on a créée **ChangeColor** le code suivant : 
+il faut créer un **Script C#**, intialiser l'arduino avec le code suivant : 
 
 `private SerialPort dataStream = New SerialPort("COM5", 9600")`
 
@@ -203,11 +204,12 @@ Remplacer le *COM5* par le port que vous avez attribué à l'arduino dans l'IDE.
 
 Avant de pouvoir communiquer avec l'arduino il faut ouvrir le **Port** avec le code suivant dans la méthode **Start()** : 
 
-`dataStream.open();`
+**SerialPort** devra être en rouge et **Rider** vous indiquera une erreur. Il suffit juste de se placer avec le curseur de la souris sur **SerialPort** et presser simultanément sur les touches **ALT** + **ENTER** et **Import type 'System.IO.Ports.SerialPort'** >> **Import type 'SerialPort' in file**.
 
-Pour communiquer avec l'arduino il suffit juste d'écrire sur sa console avec le code suivant : 
+***
 
-`dataStream.WriteLine("le message");`
+## Créer un cube
+
 
 
 
