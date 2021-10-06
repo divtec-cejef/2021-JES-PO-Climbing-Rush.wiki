@@ -49,7 +49,7 @@ IDE multiplateforme sur lequel nous coderons.
 
 * Télécharger Rider depuis ce lien : [https://www.jetbrains.com/rider/](https://www.jetbrains.com/rider/)
 * Installer Rider avec les paramètres par défaut
-* Ne pas ajouter d'option lors de premier démarrage de Rider
+* Ne pas ajouter d'options lors du premier démarrage de Rider
 * Se connecter avec son compte JetBrains lors du premier démarrage ou activer la licence d'essai de 30 jours
 
 
