@@ -137,7 +137,7 @@ Ensuite pour pouvoir utiliser les boutons dans **Unity**, il suffit d'aller dans
 
 ![Active Input Handling](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Active_Input_Handling_Both.png)
 
-### Script pour bouger le personnage avec les boutons
+### Script pour interagir avec objet grâce aux boutons
 
 Pour faire bouger le personnage, il faudra pouvoir appeler les 8 boutons qu'on vient au préalable de configurer dans **Input System**. Pour ce faire nous créons un script qui appelle une fonction qui fait monter le joueur lorsqu'on presse sur un des quatre boutons.
 
