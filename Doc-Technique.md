@@ -231,6 +231,17 @@ Pour pouvoir changer la couleur du cube il faut lui ajouter un **Material** :
 ## Test du projet
 * Glissez le script **ChangeColor** sur le cube
 * Appuyez sur le bouton play au milieu en haut
+* ![Button play](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Button_Play.png)
+* Unity vous met directement sur l'onglet **Game**
+* Vous devez normalement voir le cube, si ce n'est pas le cas, arrêtez le jeu en cliquant sur le bouton play en bleu
+   * Et bouger **Main Camera** pour que vous puissiez voir le cube depuis l'onglet **Game**
+   * Relancez le jeu
+* Si les boutons ne s'allument : 
+   * Arrêtez le jeu et relancez-le
+   * Si les LED's ne sont toujours pas allumées, arrêtez le jeu et débranchez le câble USB de l'arduino au PC et reconnecter le
+   * Relancez le jeu
+   * Si les LED's ne s'allument pas vérifiez que vous ayez mis le bon port ("COM...") dans la classe **ChangeColor**
+
 
 
 
