@@ -196,19 +196,41 @@ Dans un projet Unity, **Edit** >> **Project settings**, dans la liste déroulant
 Pour l'instant on permet juste à Unity de communiquer sur le **Port Série**, sur lequel on va communiquer avec l'arduino.
 
 Pour pouvoir gérer l'arduino depuis Unity, il suffit de remplacer dans la classe qu'on a créée **ChangeColor** le code suivant : 
-il faut créer un **Script C#**, intialiser l'arduino avec le code suivant : 
+il faut créer un **Script C#**, intialiser l'arduino avec le code suivant : https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/ChangeColorArduino
 
-`private SerialPort dataStream = New SerialPort("COM5", 9600")`
 
-Remplacer le *COM5* par le port que vous avez attribué à l'arduino dans l'IDE.
+
 
 Avant de pouvoir communiquer avec l'arduino il faut ouvrir le **Port** avec le code suivant dans la méthode **Start()** : 
 
 **SerialPort** devra être en rouge et **Rider** vous indiquera une erreur. Il suffit juste de se placer avec le curseur de la souris sur **SerialPort** et presser simultanément sur les touches **ALT** + **ENTER** et **Import type 'System.IO.Ports.SerialPort'** >> **Import type 'SerialPort' in file**.
 
+Remplacer le *COM5* par le port que vous avez attribué à l'arduino dans l'IDE.
+
+
 ***
 
 ## Créer un cube
+
+En appuyant sur les boutons avec leur couleur définie, le cube prendra la couleur du bouton pressé.
+
+Pour créer un cube : 
+* Appuyer sur le **+** en bas de l'onglet **Hierarchy**, placez-vous sur **3D Object** >> **Cube**
+* ![Create Cube](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Create_Cube_Unity.png)
+* Un cube apparaîtra dans la scène
+
+### Ajout d'un material au cube
+
+Pour pouvoir changer la couleur du cube il faut lui ajouter un **Material** : 
+* Dans le projet >> clic droit dans **Assets** >> **Create** >> **Material**
+* ![Create Material](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Material_Cube_Unity.png)
+* Glissez ce **Material** sur le cube
+
+***
+
+## Test du projet
+* Glissez le script **ChangeColor** sur le cube
+* Appuyez sur le bouton play au milieu en haut
 
 
 
