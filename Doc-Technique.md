@@ -139,33 +139,16 @@ Ensuite pour pouvoir utiliser les boutons dans **Unity**, il suffit d'aller dans
 
 ### Script pour interagir avec objet grâce aux boutons
 
-Pour faire bouger le personnage, il faudra pouvoir appeler les 4 boutons qu'on vient au préalable de configurer dans **Input System**. Pour ce faire nous créons un script qui appelle une fonction qui interagit avec un objet lorsqu'on presse sur un des quatre boutons.
+Pour faire changer la couleur du cube, il faudra pouvoir appeler les 4 boutons qu'on vient au préalable de configurer dans **Input System**. Pour ce faire nous créons un script qui appelle une fonction qui interagit avec un objet lorsqu'on presse sur un des quatre boutons.
 
 * Créer un script 
    * Dans le projet >> clic droit dans **Assets** >> **Create** >> **C# Script**
    * ![Create Script C#](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Create_Script_C%23.png)
    * Rennomer ce script **ChangeColor**
    * Ouvrez le script (double clic dessus)
-* Créer la méthode **Awake**, insérer le code suivant dedans : 
-   * `void Awake()`                                                                         
-    `{`                                                                                  
-        ` controls = new PlayerControls();`                                                  
-        `controls.Gameplay.P1_RedButton.performed += ctx => __méthodeARemplacer__ ;`       
-        `controls.Gameplay.P1_BlueButton.performed += ctx => __méthodeARemplacer__ ;`     
-        `controls.Gameplay.P1_GreenButton.performed += ctx => __méthodeARemplacer__ ;`     
-        `controls.Gameplay.P1_YellowButton.performed += ctx => __méthodeARemplacer__ ;`  
-        `controls.Gameplay.P1_PurpleButton.performed += ctx => __méthodeARemplacer__ ;`  
-    `}`                                                                                       
-* Créer une méthode qui sera appelé à chaque fois qu'on appuiera sur les boutons, remplacer __méthodeARemplacer__ par le nom de votre méthode à appeler.
-* Il faut aussi ajouter deux méthodes en plus que Unity appellera automatiquement au démarrage du jeu, pour que les boutons soient initialisés :   
-   * ` void OnEnable()`    
-     `{`  
-         `controls.Gameplay.Enable();`  
-     `}`  
-     `void OnDisable()`  
-     `{`   
-         `controls.Gameplay.Disable();`  
-     `}`   
+   * Copier le **code** du lien suivant : [https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/ChangeColor](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/ChangeColor)
+   * Coller le code que vous avez copié dans le script **ChangeColor**
+  
 
 
 ***
