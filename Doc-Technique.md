@@ -34,7 +34,7 @@ Moteur de jeu, permettant la création et la gestion de contenu 3D
 
 ### Créer un projet sur Unity Hub
 
-* Une fois **Unity Hub** ouvert, dans le volet de gauche, sélectionner **Projects** et cliquer sur **NEW** 
+* Une fois **Unity Hub** ouvert, dans le volet de gauche, sélectionner **Projects** et cliquez sur **NEW** 
 * Choisissez un **Templates 3D**
 * Nommer le projet et choisissez un emplacement où il sera sauvegardé
 * Terminer la création du projet en cliquant sur **CREATE**
@@ -99,7 +99,7 @@ En appuyant sur les boutons physiques, les boutons virtuels de 1 - 4 devrait s'a
 ***
 
 
-## Récupération des inputs des 8 boutons poussoirs
+## Récupération des inputs des 4 boutons poussoirs
 
 ### Installation du paquet **Input System**
 
@@ -114,8 +114,8 @@ Grâce à la plaque **Zero Delay Arcade**, les boutons poussoirs fonctionnent co
 
 ### Faire le lien entre Unity et les boutons poussoirs
 
-* Dans le projet > **Assets** > **Create** > **Input Actions**
-   * Nommez-le **PlayerControls**
+* Dans le projet >> clic droit dans **Assets** >> **Create** >> **Input Actions**
+   * Nommez-le **ColorControls**
 * Ouvrez-le, et ajouter **Action Maps** à l'aide du petit bouton **+**
    * Nommez-le **Gameplay**
 * Dans la deuxième colonne une action s'est créée
@@ -139,12 +139,13 @@ Ensuite pour pouvoir utiliser les boutons dans **Unity**, il suffit d'aller dans
 
 ### Script pour interagir avec objet grâce aux boutons
 
-Pour faire bouger le personnage, il faudra pouvoir appeler les 8 boutons qu'on vient au préalable de configurer dans **Input System**. Pour ce faire nous créons un script qui appelle une fonction qui fait monter le joueur lorsqu'on presse sur un des quatre boutons.
+Pour faire bouger le personnage, il faudra pouvoir appeler les 4 boutons qu'on vient au préalable de configurer dans **Input System**. Pour ce faire nous créons un script qui appelle une fonction qui interagit avec un objet lorsqu'on presse sur un des quatre boutons.
 
 * Créer un script 
-   * Clique droit >> Create >> C# Script
-   * Rennomer ce script **MovePlayer**
-   * Ouvrez le script (double clique dessus)
+   * Dans le projet >> clic droit dans **Assets** >> **Create** >> **C# Script**
+   * ![Create Script C#](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Create_Script_C%23.png)
+   * Rennomer ce script **ChangeColor**
+   * Ouvrez le script (double clic dessus)
 * Créer la méthode **Awake**, insérer le code suivant dedans : 
    * `void Awake()`                                                                         
     `{`                                                                                  
