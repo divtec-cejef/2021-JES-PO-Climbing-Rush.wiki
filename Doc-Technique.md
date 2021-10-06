@@ -15,6 +15,9 @@
    * [Brancher les LED's à l'arduino](#Brancher-les-LEDs-à-larduino)
    * [Coder l'arduino](#Coder-larduino)
    * [Relier l'arduino et unity](#relier-larduino-et-unity)
+* [Créer un cube](#créer-un-cube)
+   * [Ajout d'un material au cube](#Ajout-dun-material-au-cube)
+* [Test du projet](#test-du-projet)
 
 ## Environnement de développement
 
