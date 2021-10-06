@@ -86,7 +86,7 @@ Voici comment connecter les boutons à la plaque :
 * Brancher les fils aux boutons (répétez 4 fois)
 * ![Brancher les fils aux boutons](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Connection_boutons_fils.jpg)
 * Connecter les boutons à la plaque, **bouton 1** au **connecteur 1**, **bouton 2** au **connecteur 2**, ainsi de suite
-* ![Brancher les boutons et le câble USB sur la plaque USB Joystick](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Board_USB_Joystick.png)
+* ![Brancher les boutons et le câble USB sur la plaque USB Joystick]https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Example_Button_Connecter.jpg)
 * Connecter le port USB de la carte sur le PC
 
 
