@@ -67,11 +67,11 @@ IDE multiplateforme sur lequel nous coderons.
 ## Matériel
 
 Liste du matériels : 
-* 8x Boutons poussoirs
-* 8x Câbles pour connecter les boutons à la plaque _Zero Delay Arcade_
+* 8x ou 4x Boutons poussoirs
+* 8x ou 4x Câbles pour connecter les boutons à la plaque _Zero Delay Arcade_
 * 1x Arduino Uno
-* 8x Anneaux LED's (seeed Grove - RGB LED Ring (24x)
-* 8x Câbles pour connecter les LED's à l'arduino
+* 8x ou 4x Anneaux LED's (seeed Grove - RGB LED Ring 24x)
+* 8x ou 4x Câbles pour connecter les LED's à l'arduino
 
 ***
 
@@ -130,6 +130,12 @@ Grâce à la plaque **Zero Delay Arcade**, les boutons poussoirs fonctionnent co
    * ![All buttons](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_Control_Gameplay_buttons.png)
 
 Avant de fermer cette fenêtre, il faut respectivement attribuer ces touches en C#, pour ce faire il suffit de cocher la case **Generate C# Class** et ensuite **Apply**.
+
+![Generate C# Code](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Generate_Code_C%23_Buttons.png)
+
+Ensuite pour pouvoir utiliser les boutons dans **Unity**, il suffit d'aller dans **Eddit** (sur le ruban en haut de la fenêtre) >> **Project Settings** >> se placer sur **Player** >> déroulez **Other Settings** >> descendez jusqu'à **Configuration**, modifier le paramètre de **Active Input Handling**, déroulez la liste déroulante, et cliquez sur **Both**.
+
+
 
 ### Script pour bouger le personnage avec les boutons
 
