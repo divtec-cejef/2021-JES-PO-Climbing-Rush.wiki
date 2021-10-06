@@ -200,13 +200,8 @@ Dans un projet Unity, **Edit** >> **Project settings**, dans la liste déroulant
 
 Pour l'instant on permet juste à Unity de communiquer sur le **Port Série**, sur lequel on va communiquer avec l'arduino.
 
-Pour pouvoir gérer l'arduino depuis Unity, il suffit de remplacer dans la classe qu'on a créée **ChangeColor** le code suivant : 
-il faut créer un **Script C#**, intialiser l'arduino avec le code suivant : https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/ChangeColorArduino
+Pour pouvoir gérer l'arduino depuis Unity, il suffit de remplacer dans le code de la classe qu'on a créée **ChangeColor** par le code suivant : https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/ChangeColorArduino
 
-
-
-
-Avant de pouvoir communiquer avec l'arduino il faut ouvrir le **Port** avec le code suivant dans la méthode **Start()** : 
 
 **SerialPort** devra être en rouge et **Rider** vous indiquera une erreur. Il suffit juste de se placer avec le curseur de la souris sur **SerialPort** et presser simultanément sur les touches **ALT** + **ENTER** et **Import type 'System.IO.Ports.SerialPort'** >> **Import type 'SerialPort' in file**.
 
