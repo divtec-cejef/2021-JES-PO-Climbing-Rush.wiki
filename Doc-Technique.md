@@ -239,9 +239,19 @@ Pour pouvoir changer la couleur du cube il faut lui ajouter un **Material** :
    * Relancez le jeu
 * Si les boutons ne s'allument pas : 
    * Arrêtez le jeu et relancez-le
-   * Si les LED's ne sont toujours pas allumées, arrêtez le jeu et débranchez le câble USB de l'arduino au PC et reconnecter le
+   * Si les LED's ne sont toujours pas allumées, arrêtez le jeu et débranchez le câble USB de l'arduino au PC et reconnectez-le
    * Relancez le jeu
    * Si les LED's ne s'allument pas vérifiez que vous ayez mis le bon port ("COM...") dans la classe **ChangeColor**
+
+Vous pouvez changer la couleur des boutons mais chaque bouton peut prendre seulement quatre couleurs qui sont : 
+* Rouge
+* Vert
+* Bleu
+* Jaune
+
+Si vous voulez changer la couleur des boutons, ouvrez la classe **ChangeColor**, dans la méthode **Start**, il suffit de changer les quatre lignes qui commencent part **dataStream.WriteLine("...")**. Les numéros **1 - 2 - 3 - 4** correspondent aux numéros des boutons et **r - b - g - y** correspond à la couleur que ces boutons doivent prendre.
+
+🟡 Si vous changez la couleur des boutons, il faut aussi changer la couleur qu'on passe en paramètre dans la méthode **ChangeColorOfCube**.
 
 
 
