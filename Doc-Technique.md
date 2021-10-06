@@ -136,7 +136,7 @@ Avant de fermer cette fenêtre, il faut respectivement attribuer ces touches en 
 
 ![Generate C# Code](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Generate_Code_C%23_Buttons.png)
 
-Ensuite pour pouvoir utiliser les boutons dans **Unity**, il suffit d'aller dans **Eddit** (sur le ruban en haut de la fenêtre) >> **Project Settings** >> se placer sur **Player** >> déroulez **Other Settings** >> descendez jusqu'à **Configuration**, modifier le paramètre de **Active Input Handling**, déroulez la liste déroulante, et cliquez sur **Both**.
+Ensuite pour pouvoir utiliser les boutons dans **Unity**, il suffit d'aller dans **Edit** (sur le ruban en haut de la fenêtre) >> **Project Settings** >> se placer sur **Player** >> déroulez **Other Settings** >> descendez jusqu'à **Configuration**, modifier le paramètre de **Active Input Handling**, déroulez la liste déroulante, et cliquez sur **Both**.
 
 ![Active Input Handling](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Active_Input_Handling_Both.png)
 
