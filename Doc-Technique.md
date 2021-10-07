@@ -59,7 +59,7 @@ IDE multiplateforme sur lequel nous coderons.
 #### Ouvrir les scripts C sharp sur Rider depuis Unity 
 
 * Dans un projet Unity suivre les étapes suivantes :
-* Edit > Preferences > Exertnal Tools
+* Edit > Preferences > External Tools
 * Sous la liste déroulante _External Script Editor_ choisir Rider xxxx.x.x (numéro de version)
 * ![Fenêtre des preferences Unity](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Unity_external_tools.png)
 
@@ -140,7 +140,7 @@ Ensuite pour pouvoir utiliser les boutons dans **Unity**, il suffit d'aller dans
 
 ![Active Input Handling](https://github.com/divtec-cejef/2021-JES-PO-Climbing-Rush/blob/main/img/Active_Input_Handling_Both.png)
 
-### Script pour interagir avec objet grâce aux boutons
+### Script pour interagir avec un objet grâce aux boutons
 
 Pour faire changer la couleur du cube, il faudra pouvoir appeler les 4 boutons qu'on vient au préalable de configurer dans **Input System**. Pour ce faire nous créons un script qui appelle une fonction qui interagit avec un objet lorsqu'on presse sur un des quatre boutons.
 
